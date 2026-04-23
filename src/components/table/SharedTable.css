@@ -1,0 +1,40 @@
+.page-dark-filter-control {
+  background-color: var(--page-input-bg);
+  color: var(--text-main);
+}
+
+.page-dark-filter-control option {
+  color: #111827;
+  background-color: #fff;
+}
+
+.page-search-wrap-300 {
+  max-width: 300px;
+}
+
+.page-search-wrap-320 {
+  max-width: 320px;
+}
+
+.page-search-addon {
+  background-color: var(--page-search-bg);
+  color: var(--text-main);
+}
+
+.page-search-input {
+  background-color: var(--page-search-bg);
+  color: var(--text-main);
+  box-shadow: none;
+}
+
+.page-search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.page-dark-table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--text-main);
+  --bs-table-border-color: var(--border-soft);
+  --bs-table-hover-bg: rgba(128, 128, 128, 0.08);
+  --bs-table-hover-color: var(--text-main);
+}

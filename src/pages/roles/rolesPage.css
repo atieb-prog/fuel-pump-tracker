@@ -1,0 +1,23 @@
+.roles-role-badge {
+  color: #0b1020;
+  font-weight: 700;
+}
+
+.roles-role-badge-admin {
+  background-color: #ef4444;
+}
+
+.roles-role-badge-default {
+  background-color: #38bdf8;
+}
+
+.roles-permissions-wrap {
+  max-width: 420px;
+}
+
+.roles-permission-badge {
+  background-color: #cbd5e1;
+  color: #0f172a;
+  border: 1px solid #94a3b8;
+  font-weight: 600;
+}

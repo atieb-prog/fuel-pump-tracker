@@ -1,0 +1,82 @@
+.login-page {
+  --login-bg-base: #0a0e18;
+  --login-radial-a: #1e3a5f;
+  --login-radial-b: #0f1f3f;
+  --login-card-bg: #10243a;
+  --login-field-bg: #1a2f47;
+  --login-text-main: #f0f4fa;
+  --login-text-muted: #a9bccf;
+  --login-border: rgba(255, 255, 255, 0.14);
+  --login-input-border: rgba(255, 255, 255, 0.16);
+  --login-focus-ring: rgba(59, 130, 246, 0.28);
+}
+
+.login-page.light {
+  --login-bg-base: #e3e8f1;
+  --login-radial-a: rgba(148, 163, 184, 0.28);
+  --login-radial-b: rgba(100, 116, 139, 0.24);
+  --login-card-bg: #edf1f7;
+  --login-field-bg: #e6ebf3;
+  --login-text-main: #1f2a3d;
+  --login-text-muted: #5b6b82;
+  --login-border: rgba(15, 23, 42, 0.1);
+  --login-input-border: rgba(15, 23, 42, 0.12);
+  --login-focus-ring: rgba(37, 99, 235, 0.18);
+}
+
+.login-page-bg {
+  background:
+    radial-gradient(circle at 16% 18%, var(--login-radial-a) 0%, transparent 38%),
+    radial-gradient(circle at 86% 82%, var(--login-radial-b) 0%, transparent 40%),
+    var(--login-bg-base);
+}
+
+.login-page-shell {
+  max-width: 420px;
+}
+
+.login-logo {
+  max-width: 170px;
+}
+
+.login-page.light .login-logo {
+  filter: invert(1) brightness(0.88);
+}
+
+.login-text {
+  color: var(--login-text-main);
+}
+
+.login-muted {
+  color: var(--login-text-muted);
+}
+
+.login-card {
+  background-color: var(--login-card-bg);
+  border: 1px solid var(--login-border);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+}
+
+.login-page.light .login-card {
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+.login-field-bg {
+  background-color: var(--login-field-bg);
+  border-color: var(--login-input-border) !important;
+}
+
+.login-field-bg:focus,
+.login-field-bg:focus-visible {
+  box-shadow: 0 0 0 0.2rem var(--login-focus-ring) !important;
+  outline: none;
+}
+
+.login-field-bg::placeholder {
+  color: var(--login-text-muted);
+}
+
+.login-submit-btn {
+  background: linear-gradient(90deg, #2e63d3, #4a86e8);
+  border: none;
+}

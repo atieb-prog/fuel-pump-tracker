@@ -1,0 +1,11 @@
+.page-dark-surface {
+  background: var(--page-surface);
+  color: var(--text-main);
+  min-height: 100%;
+}
+
+.page-dark-card {
+  background-color: var(--page-card);
+  color: var(--text-main);
+  border-radius: 14px;
+}
