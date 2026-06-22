@@ -14,7 +14,7 @@ import ProfilePage from "@pages/profile/profilePage";
 export const router = createBrowserRouter([
     {
         path: "/",
-        element: <Navigate to={RoutePath.LOGIN} replace />,
+        element: <Navigate to={RoutePath.DASHBOARD} replace />,
     },
     {
         path: RoutePath.LOGIN,
